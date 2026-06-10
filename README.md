@@ -46,7 +46,8 @@ init su `vault-0`:
 kubectl exec -n vault -ti vault-0 -- vault operator init
 ```
 Output:
-``` Unseal Key 1: xxx
+```bash 
+    Unseal Key 1: xxx
     Unseal Key 2: xxx
     Unseal Key 3: xxx
     Unseal Key 4: xxx
@@ -210,7 +211,7 @@ exit
 ```
 
 Crea VaultConnection:
-```bash
+```yaml
 # nano vso-vaultconnection.yaml
 apiVersion: secrets.hashicorp.com/v1beta1
 kind: VaultConnection
